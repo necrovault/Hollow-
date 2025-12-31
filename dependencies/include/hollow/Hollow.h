@@ -13,7 +13,4 @@
 #include "Texture.h"
 #include "Mesh.h"
 #include "Timer.h"
-
-
-// repairs
-//#define GLFW_INCLUDE_NONE
+#include "Cube.h"
